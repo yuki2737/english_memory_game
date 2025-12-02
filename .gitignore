@@ -1,0 +1,71 @@
+# ========= General =========
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ========= IDE Settings =========
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.xcuserstate
+*.xcuserdata/
+
+# ========= Flutter / Dart / Pub =========
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+flutter_export_environment.sh
+
+# ========= Flutter Plugins =========
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# ========= iOS =========
+**/ios/Flutter/.last_build_id
+ios/Podfile.lock
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
+DerivedData/
+app.*.symbols
+app.*.map.json
+
+# ========= Android =========
+**/gradle-wrapper.jar
+.gradle/
+local.properties
+android/app/debug
+android/app/profile
+android/app/release
+key.properties
+
+# ========= macOS =========
+macos/Podfile.lock
+macos/Pods/
+
+# ========= Windows =========
+windows/flutter/ephemeral/
+
+# ========= Other =========
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Ignore sensitive or temp files
+*.tmp
+*.bak
